@@ -29,6 +29,24 @@
 <br/>
 
 <p align="center">
+  <a href="https://github.com/realhassanabbasi/likhsaaf"><b>LikhSaaf</b></a><br/>
+  <i>AI ko humari wali typing samjhao</i> — a zero-dependency guard that teaches LLMs how Pakistan and India actually type. It normalizes Roman Urdu / Hinglish chat spelling (<code>mujhy → mujhe</code>, <code>nhi → nahi</code>), <b>shields negations and constraints</b> so the model never drops the word "not", detects script and code-mixing, estimates token cost per script, and wraps the message so the reply comes back in the script the user used. Ships a 110-intent × 4-form preservation bench. <b>19 tests green.</b><br/>
+  <i>My contribution: everything — lexicon, shield logic, dataset, CLI, tests, docs, playground.</i><br/>
+  <code>Python</code> <code>Roman Urdu NLP</code> <code>LLM guardrails</code> <code>zero dependencies</code>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/realhassanabbasi/tinyrag"><b>TinyRAG</b></a><br/>
+  Retrieval-augmented generation with <b>no frameworks and no API key</b> — TF-IDF + cosine similarity written from scratch. Index your documents, ask questions, get answers with citations, and an honest "not in the docs" when the answer isn't there. <b>303 tests green</b>, zero dependencies.<br/>
+  <i>My contribution: everything — retrieval math, chunking, CLI, tests, docs.</i><br/>
+  <code>Python</code> <code>RAG from scratch</code> <code>TF-IDF</code> <code>cited answers</code>
+</p>
+
+<br/>
+
+<p align="center">
   <a href="https://github.com/realhassanabbasi/Data_structures"><b>Data Structures in C++</b></a><br/>
   Stacks, queues, linked lists, trees, hash maps — implemented from scratch, documented for learners, with <b>code-verified Big-O tables</b> for every operation. <b>137 assertion-based checks, all passing.</b> The suite caught a real const-correctness bug in <code>QueueArray</code> — and I fixed it.<br/>
   <i>My contribution: all implementations + the test suite — 3rd-semester coursework taken beyond the syllabus.</i><br/>
@@ -55,7 +73,7 @@
   <b>Web:</b> React · Next.js · Tailwind CSS · HTML/CSS · Cloudflare<br/>
   <b>Tools:</b> Git · GitHub Actions basics · ffmpeg/media tooling<br/><br/>
   <i>Every technology above is tied to a repository where I've actually used it — no badge without proof.</i><br/>
-  <i>See <a href="https://github.com/realhassanabbasi/promptsmith">PromptSmith</a>, <a href="https://github.com/realhassanabbasi/Data_structures">Data Structures</a>, <a href="https://github.com/realhassanabbasi/cortvex-digital-core">Cortvex Digital</a>, <a href="https://github.com/realhassanabbasi/Cortvex-web-HassanAbbasi">Cortvex Web</a>.</i>
+  <i>See <a href="https://github.com/realhassanabbasi/promptsmith">PromptSmith</a>, <a href="https://github.com/realhassanabbasi/likhsaaf">LikhSaaf</a>, <a href="https://github.com/realhassanabbasi/tinyrag">TinyRAG</a>, <a href="https://github.com/realhassanabbasi/Data_structures">Data Structures</a>, <a href="https://github.com/realhassanabbasi/cortvex-digital-core">Cortvex Digital</a>, <a href="https://github.com/realhassanabbasi/Cortvex-web-HassanAbbasi">Cortvex Web</a>.</i>
 </p>
 
 <br/><br/>
@@ -65,7 +83,7 @@
 <br/>
 
 <p align="center">
-  <b>Testing</b> — every flagship ships with a passing test suite (137 checks on Data Structures, 138 on PromptSmith)<br/>
+  <b>Testing</b> — every flagship ships with a passing test suite (671 tests on PromptSmith, 303 on TinyRAG, 19 on LikhSaaf, 137 checks on Data Structures)<br/>
   <b>Code quality</b> — <code>-Wall -Wextra</code> clean builds, const-correctness, no warnings tolerated<br/>
   <b>Documentation</b> — full README on every repo: what, why, how to run, what I learned, honest limitations<br/>
   <b>Honesty</b> — adapted work is credited, licenses kept, contributions stated plainly
