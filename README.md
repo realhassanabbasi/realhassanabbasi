@@ -38,6 +38,15 @@
 <br/>
 
 <p align="center">
+  <a href="https://github.com/realhassanabbasi/bolchaal"><b>BolChaal</b></a><br/>
+  <i>AI ki Roman Urdu ko insaan jaisa banao</i> — scores how "AI-sounding" Roman Urdu / Hinglish text is (every point named and inspectable) and rewrites stiff news-anchor phrases into real chat register. Four modes — WhatsApp, caption, student, customer — a 100-pair before/after dataset, and a browser playground. <b>16 tests green</b>, zero dependencies, no API.<br/>
+  <i>My contribution: everything — tell rules, rewrite lexicon, dataset, CLI, tests, docs, playground.</i><br/>
+  <code>Python</code> <code>Roman Urdu NLP</code> <code>humanizer</code> <code>zero dependencies</code>
+</p>
+
+<br/>
+
+<p align="center">
   <a href="https://github.com/realhassanabbasi/tinyrag"><b>TinyRAG</b></a><br/>
   Retrieval-augmented generation with <b>no frameworks and no API key</b> — TF-IDF + cosine similarity written from scratch. Index your documents, ask questions, get answers with citations, and an honest "not in the docs" when the answer isn't there. <b>303 tests green</b>, zero dependencies.<br/>
   <i>My contribution: everything — retrieval math, chunking, CLI, tests, docs.</i><br/>
@@ -56,7 +65,7 @@
 <br/>
 
 <p align="center">
-  <b>Vocvia</b> — <i>in active development</i><br/>
+  <a href="https://github.com/realhassanabbasi/vocvia"><b>Vocvia</b></a> — <i>in active development</i><br/>
   Field-wise vocabulary library so beginners can prompt AI effectively. The product thesis behind everything above.<br/>
   <i>My contribution: founder — product, code, and brand design.</i>
 </p>
@@ -73,7 +82,7 @@
   <b>Web:</b> React · Next.js · Tailwind CSS · HTML/CSS · Cloudflare<br/>
   <b>Tools:</b> Git · GitHub Actions basics · ffmpeg/media tooling<br/><br/>
   <i>Every technology above is tied to a repository where I've actually used it — no badge without proof.</i><br/>
-  <i>See <a href="https://github.com/realhassanabbasi/promptsmith">PromptSmith</a>, <a href="https://github.com/realhassanabbasi/likhsaaf">LikhSaaf</a>, <a href="https://github.com/realhassanabbasi/tinyrag">TinyRAG</a>, <a href="https://github.com/realhassanabbasi/Data_structures">Data Structures</a>, <a href="https://github.com/realhassanabbasi/cortvex-digital-core">Cortvex Digital</a>, <a href="https://github.com/realhassanabbasi/Cortvex-web-HassanAbbasi">Cortvex Web</a>.</i>
+  <i>See <a href="https://github.com/realhassanabbasi/promptsmith">PromptSmith</a>, <a href="https://github.com/realhassanabbasi/likhsaaf">LikhSaaf</a>, <a href="https://github.com/realhassanabbasi/bolchaal">BolChaal</a>, <a href="https://github.com/realhassanabbasi/tinyrag">TinyRAG</a>, <a href="https://github.com/realhassanabbasi/vocvia">Vocvia</a>, <a href="https://github.com/realhassanabbasi/Data_structures">Data Structures</a>, <a href="https://github.com/realhassanabbasi/cortvex-digital-core">Cortvex Digital</a>, <a href="https://github.com/realhassanabbasi/Cortvex-web-HassanAbbasi">Cortvex Web</a>.</i>
 </p>
 
 <br/><br/>
@@ -83,7 +92,7 @@
 <br/>
 
 <p align="center">
-  <b>Testing</b> — every flagship ships with a passing test suite (671 tests on PromptSmith, 303 on TinyRAG, 19 on LikhSaaf, 137 checks on Data Structures)<br/>
+  <b>Testing</b> — every flagship ships with a passing test suite (671 tests on PromptSmith, 303 on TinyRAG, 19 on LikhSaaf, 16 on BolChaal, 137 checks on Data Structures)<br/>
   <b>Code quality</b> — <code>-Wall -Wextra</code> clean builds, const-correctness, no warnings tolerated<br/>
   <b>Documentation</b> — full README on every repo: what, why, how to run, what I learned, honest limitations<br/>
   <b>Honesty</b> — adapted work is credited, licenses kept, contributions stated plainly
