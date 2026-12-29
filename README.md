@@ -47,6 +47,15 @@
 <br/>
 
 <p align="center">
+  <a href="https://github.com/realhassanabbasi/truckart"><b>TruckArt</b></a><br/>
+  Pakistani truck art as a <b>design system your AI agent can read</b> — phool-patti panels, peacocks, mirror mosaic and jhalar fringe encoded as a palette, panel system, six original SVG motifs, three intensity levels, and <b>pre-checked contrast pairs</b> so ornament never sits behind body text. Ships as <code>DESIGN.md</code> + installable <code>SKILL.md</code> + zero-dependency CSS, with a single-file preview.<br/>
+  <i>My contribution: everything — design rules, palette, motifs, CSS, skill, preview.</i><br/>
+  <code>design system</code> <code>agent skill</code> <code>CSS</code> <code>accessibility</code>
+</p>
+
+<br/>
+
+<p align="center">
   <a href="https://github.com/realhassanabbasi/tinyrag"><b>TinyRAG</b></a><br/>
   Retrieval-augmented generation with <b>no frameworks and no API key</b> — TF-IDF + cosine similarity written from scratch. Index your documents, ask questions, get answers with citations, and an honest "not in the docs" when the answer isn't there. <b>303 tests green</b>, zero dependencies.<br/>
   <i>My contribution: everything — retrieval math, chunking, CLI, tests, docs.</i><br/>
@@ -82,7 +91,7 @@
   <b>Web:</b> React · Next.js · Tailwind CSS · HTML/CSS · Cloudflare<br/>
   <b>Tools:</b> Git · GitHub Actions basics · ffmpeg/media tooling<br/><br/>
   <i>Every technology above is tied to a repository where I've actually used it — no badge without proof.</i><br/>
-  <i>See <a href="https://github.com/realhassanabbasi/promptsmith">PromptSmith</a>, <a href="https://github.com/realhassanabbasi/likhsaaf">LikhSaaf</a>, <a href="https://github.com/realhassanabbasi/bolchaal">BolChaal</a>, <a href="https://github.com/realhassanabbasi/tinyrag">TinyRAG</a>, <a href="https://github.com/realhassanabbasi/vocvia">Vocvia</a>, <a href="https://github.com/realhassanabbasi/Data_structures">Data Structures</a>, <a href="https://github.com/realhassanabbasi/cortvex-digital-core">Cortvex Digital</a>, <a href="https://github.com/realhassanabbasi/Cortvex-web-HassanAbbasi">Cortvex Web</a>.</i>
+  <i>See <a href="https://github.com/realhassanabbasi/promptsmith">PromptSmith</a>, <a href="https://github.com/realhassanabbasi/likhsaaf">LikhSaaf</a>, <a href="https://github.com/realhassanabbasi/bolchaal">BolChaal</a>, <a href="https://github.com/realhassanabbasi/truckart">TruckArt</a>, <a href="https://github.com/realhassanabbasi/tinyrag">TinyRAG</a>, <a href="https://github.com/realhassanabbasi/vocvia">Vocvia</a>, <a href="https://github.com/realhassanabbasi/Data_structures">Data Structures</a>, <a href="https://github.com/realhassanabbasi/cortvex-digital-core">Cortvex Digital</a>, <a href="https://github.com/realhassanabbasi/Cortvex-web-HassanAbbasi">Cortvex Web</a>.</i>
 </p>
 
 <br/><br/>
