@@ -39,7 +39,7 @@
 
 <p align="center">
   <a href="https://github.com/realhassanabbasi/bolchaal"><b>BolChaal</b></a><br/>
-  <i>AI ki Roman Urdu ko insaan jaisa banao</i> — scores how "AI-sounding" Roman Urdu / Hinglish text is (every point named and inspectable) and rewrites stiff news-anchor phrases into real chat register. Four modes — WhatsApp, caption, student, customer — a 100-pair before/after dataset, and a browser playground. <b>16 tests green</b>, zero dependencies, no API.<br/>
+  <i>AI ki Roman Urdu ko insaan jaisa banao</i> — scores how "AI-sounding" Roman Urdu / Hinglish text is (every point named and inspectable) and rewrites stiff news-anchor phrases into real chat register. Four modes — WhatsApp, caption, student, customer — a 100-pair before/after dataset, and a browser playground. <b>24 tests green</b>, a <code>check</code> publish gate, zero dependencies, no API.<br/>
   <i>My contribution: everything — tell rules, rewrite lexicon, dataset, CLI, tests, docs, playground.</i><br/>
   <code>Python</code> <code>Roman Urdu NLP</code> <code>humanizer</code> <code>zero dependencies</code>
 </p>
